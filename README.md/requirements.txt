@@ -1,0 +1,4 @@
+This project (Data Epic week 2 task) simulates an Artificial Pancreas System that automatically regulates blood glucose levels by balancing insulin delivery with meal intake and physical activity. 
+It’s designed as part of the Data Engineering Cohort (Week 2 Unit Testing Assignment)
+To demonstrate practical use of Object-Oriented Programming (OOP) and automated testing using pytest.
+All tests passed successfully
